@@ -1,0 +1,501 @@
+{
+	"player1": "bf",
+	"events": [
+		[
+			49350,
+			[
+				["", "", ""]
+			]
+		]
+	],
+	"gfVersion": "Saske",
+	"notes": [
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"mustHitSection": false
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"mustHitSection": true
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"mustHitSection": false
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"mustHitSection": true
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"mustHitSection": false
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[13650, 1, 0],
+				[14100, 2, 0],
+				[14250, 0, 0]
+			],
+			"mustHitSection": true
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[14550, 0, 0],
+				[14850, 2, 0],
+				[15150, 1, 0],
+				[15450, 0, 0],
+				[15600, 2, 0],
+				[15900, 1, 0],
+				[16350, 1, 375],
+				[16650, 1, 0]
+			],
+			"mustHitSection": false
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[16800, 1, 0],
+				[17250, 4, 0],
+				[17550, 5, 0],
+				[17850, 5, 0],
+				[18000, 6, 0],
+				[18300, 5, 0],
+				[18900, 4, 0]
+			],
+			"mustHitSection": true
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[19200, 5, 0],
+				[19500, 6, 0],
+				[19800, 5, 375],
+				[20100, 5, 0],
+				[20250, 5, 0],
+				[20550, 0, 0],
+				[20700, 1, 0],
+				[21150, 0, 0],
+				[21300, 2, 0]
+			],
+			"mustHitSection": false
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[21750, 0, 525],
+				[22500, 1, 375],
+				[22800, 1, 0],
+				[22950, 1, 0],
+				[23100, 2, 450],
+				[23100, 3, 450]
+			],
+			"mustHitSection": true
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[24000, 4, 450],
+				[24300, 5, 0],
+				[24600, 6, 0],
+				[24900, 5, 0],
+				[25200, 5, 0],
+				[25350, 6, 0],
+				[25950, 6, 0],
+				[26250, 4, 0]
+			],
+			"mustHitSection": false
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[26850, 4, 450]
+			],
+			"mustHitSection": true
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[30750, 1, 450],
+				[30750, 0, 450]
+			],
+			"mustHitSection": false
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[31200, 1, 0],
+				[31500, 2, 0],
+				[31800, 0, 0],
+				[32100, 1, 0],
+				[32850, 1, 0],
+				[33150, 3, 0],
+				[33300, 0, 0]
+			],
+			"mustHitSection": true
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[33600, 0, 0],
+				[34200, 5, 0],
+				[34500, 6, 0],
+				[34800, 4, 0],
+				[35100, 6, 0],
+				[35250, 6, 0],
+				[35550, 5, 375]
+			],
+			"mustHitSection": false
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[36150, 5, 0],
+				[36150, 6, 0],
+				[36300, 6, 0],
+				[36450, 5, 0],
+				[36450, 6, 0],
+				[36600, 5, 0],
+				[36750, 6, 525],
+				[37650, 0, 225],
+				[37650, 1, 225],
+				[37950, 1, 300],
+				[37950, 2, 300],
+				[38250, 0, 0]
+			],
+			"mustHitSection": true
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[38550, 0, 0],
+				[38700, 2, 0],
+				[39000, 0, 600],
+				[39600, 2, 0],
+				[39600, 1, 0],
+				[39750, 2, 0],
+				[39900, 2, 0],
+				[39900, 1, 0],
+				[40050, 1, 0],
+				[40200, 2, 450]
+			],
+			"mustHitSection": false
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[41250, 4, 0],
+				[41550, 6, 0],
+				[41700, 5, 0],
+				[41850, 4, 0],
+				[42150, 6, 300],
+				[42600, 5, 300],
+				[43050, 4, 0]
+			],
+			"mustHitSection": true
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[43350, 5, 0],
+				[43650, 6, 0],
+				[43950, 4, 375],
+				[44550, 4, 450],
+				[44550, 0, 450],
+				[45000, 5, 1050],
+				[45000, 1, 1050]
+			],
+			"mustHitSection": false
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[46050, 4, 0],
+				[46050, 0, 0],
+				[46350, 5, 0],
+				[46350, 1, 0],
+				[46650, 6, 375],
+				[46650, 2, 375],
+				[47100, 5, 300],
+				[47100, 1, 300]
+			],
+			"mustHitSection": true
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[48000, 0, 525],
+				[48000, 4, 525],
+				[48450, 1, 900],
+				[48450, 5, 900],
+				[49200, 2, 0],
+				[49200, 6, 0],
+				[49500, 0, 0],
+				[49500, 4, 0],
+				[49800, 3, 0],
+				[49800, 7, 0],
+				[49950, 2, 600],
+				[49950, 6, 600]
+			],
+			"mustHitSection": false
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[50550, 1, 600],
+				[50550, 5, 600],
+				[51450, 0, 450],
+				[51450, 4, 450],
+				[51900, 1, 750],
+				[51900, 5, 750]
+			],
+			"mustHitSection": true
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[53100, 0, 225],
+				[53100, 4, 225],
+				[53400, 1, 375],
+				[53400, 5, 375],
+				[53850, 2, 525],
+				[53850, 6, 525],
+				[54600, 0, 0],
+				[54600, 4, 0],
+				[54900, 1, 0],
+				[54900, 5, 0]
+			],
+			"mustHitSection": false
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[55350, 2, 0],
+				[55350, 6, 0],
+				[55800, 3, 0],
+				[55800, 7, 0],
+				[55950, 2, 0],
+				[55950, 6, 0],
+				[56250, 1, 0],
+				[56250, 5, 0],
+				[56550, 0, 525],
+				[56550, 4, 525],
+				[56850, 1, 0],
+				[56850, 5, 0],
+				[57000, 2, 0],
+				[57000, 6, 0],
+				[57300, 1, 450],
+				[57300, 5, 450]
+			],
+			"mustHitSection": true
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"mustHitSection": false
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"mustHitSection": true
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"mustHitSection": false
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"mustHitSection": true
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[67650, 0, 525],
+				[67650, 4, 525],
+				[68100, 1, 975],
+				[68100, 5, 975],
+				[69150, 1, 0],
+				[69150, 5, 0],
+				[69450, 2, 0],
+				[69450, 6, 0]
+			],
+			"mustHitSection": false
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[69750, 0, 450],
+				[69750, 4, 450],
+				[70200, 2, 375],
+				[70200, 6, 375],
+				[70950, 0, 450],
+				[70950, 4, 450],
+				[71400, 1, 825],
+				[71400, 5, 825]
+			],
+			"mustHitSection": true
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[72300, 0, 0],
+				[72300, 4, 0],
+				[72600, 2, 0],
+				[72600, 6, 0],
+				[72900, 0, 450],
+				[72900, 4, 450],
+				[73350, 3, 600],
+				[73350, 7, 600]
+			],
+			"mustHitSection": false
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[74550, 0, 675],
+				[74550, 4, 675],
+				[75000, 1, 1050],
+				[75000, 5, 1050],
+				[75750, 2, 0],
+				[75750, 6, 0],
+				[76050, 0, 0],
+				[76050, 4, 0],
+				[76350, 2, 375],
+				[76350, 6, 375]
+			],
+			"mustHitSection": true
+		},
+		{
+			"sectionBeats": 4,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[76950, 0, 525],
+				[76950, 4, 525],
+				[77550, 1, 0],
+				[77550, 5, 0],
+				[77850, 0, 750],
+				[77850, 4, 750],
+				[78150, 1, 375],
+				[78150, 5, 375],
+				[78750, 2, 0],
+				[78750, 6, 0],
+				[79050, 0, 0],
+				[79050, 4, 0]
+			],
+			"altAnim": false,
+			"bpm": 100,
+			"changeBPM": false,
+			"mustHitSection": true
+		},
+		{
+			"sectionBeats": 4,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[79350, 1, 375],
+				[79350, 5, 375],
+				[79800, 3, 0],
+				[79800, 7, 0],
+				[80100, 1, 300],
+				[80100, 5, 300],
+				[80400, 0, 450],
+				[80400, 4, 450],
+				[81300, 0, 525],
+				[81300, 4, 525]
+			],
+			"altAnim": false,
+			"bpm": 100,
+			"changeBPM": false,
+			"mustHitSection": true
+		},
+		{
+			"sectionBeats": 4,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[81750, 1, 900],
+				[82650, 0, 0],
+				[82950, 1, 0],
+				[83250, 2, 375],
+				[83550, 1, 450]
+			],
+			"altAnim": false,
+			"bpm": 100,
+			"changeBPM": false,
+			"mustHitSection": true
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[84600, 0, 525],
+				[84600, 4, 525],
+				[85200, 1, 675],
+				[85200, 5, 675],
+				[85950, 2, 0],
+				[85950, 6, 0],
+				[86250, 0, 375],
+				[86250, 4, 375]
+			],
+			"typeOfSection": 0,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 100
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[86700, 1, 525],
+				[86700, 5, 525],
+				[87150, 2, 450],
+				[87150, 6, 450]
+			],
+			"typeOfSection": 0,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 100
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"typeOfSection": 0,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 100
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 100
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"gfSection": false,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 100
+		}
+	],
+	"player2": "Naruto",
+	"song": "Bopeebo",
+	"validScore": true,
+	"stage": "bg",
+	"needsVoices": true,
+	"format": "psych_v1_convert",
+	"bpm": 100,
+	"speed": 1
+}
